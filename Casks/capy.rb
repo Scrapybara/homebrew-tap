@@ -1,9 +1,9 @@
 cask "capy" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.2"
-  sha256 arm:   "07ffb38d169e15423bfd6e4b2a0002f800799e37465b2cc404c3a3f88cb22ad0",
-         intel: "433d883743650aea2a7f87c8c3ea2f893b395cc810187d33be3e81ef762f90b2"
+  version "0.11.0"
+  sha256 arm:   "82a756385d822675eeb3e245ff69f55d2e26413ac63f71d58936d74624a6a75e",
+         intel: "4911b83196ebc5c82e501f28d3e92826250ad1dee4560d08ad4f200a1920e304"
 
   url "https://downloads.capy.ai/stable/Capy-#{version}-#{arch}.dmg"
   name "Capy"
